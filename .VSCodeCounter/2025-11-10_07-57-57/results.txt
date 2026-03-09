@@ -1,0 +1,60 @@
+Date : 2025-11-10 07:57:57
+Directory : c:\xampp\htdocs\restaurante\lineas
+Total : 32 files,  6529 codes, 479 comments, 840 blanks, all 7848 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| PHP        |         22 |      4,405 |        288 |        575 |      5,268 |
+| HTML       |          5 |      1,382 |          1 |        135 |      1,518 |
+| PostCSS    |          2 |        400 |        167 |         93 |        660 |
+| JavaScript |          1 |        259 |         23 |         35 |        317 |
+| JSON       |          2 |         83 |          0 |          2 |         85 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                        | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                           |         32 |      6,529 |        479 |        840 |      7,848 |
++-------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                                    | language   | code       | comment    | blank      | total      |
++-------------------------------------------------------------+------------+------------+------------+------------+------------+
+| c:\xampp\htdocs\restaurante\lineas\actualizar_carrito.php   | PHP        |         10 |          0 |          1 |         11 |
+| c:\xampp\htdocs\restaurante\lineas\agregar_carrito.php      | PHP        |         32 |          4 |          8 |         44 |
+| c:\xampp\htdocs\restaurante\lineas\asistente.js             | JavaScript |        259 |         23 |         35 |        317 |
+| c:\xampp\htdocs\restaurante\lineas\asistente_ia.php         | PHP        |        175 |         22 |         29 |        226 |
+| c:\xampp\htdocs\restaurante\lineas\buscar_producto.php      | PHP        |         13 |          0 |          6 |         19 |
+| c:\xampp\htdocs\restaurante\lineas\composer.json            | JSON       |          5 |          0 |          1 |          6 |
+| c:\xampp\htdocs\restaurante\lineas\composer.lock            | JSON       |         78 |          0 |          1 |         79 |
+| c:\xampp\htdocs\restaurante\lineas\conexion.php             | PHP        |         10 |          2 |          3 |         15 |
+| c:\xampp\htdocs\restaurante\lineas\deposito.html            | HTML       |        278 |          0 |         41 |        319 |
+| c:\xampp\htdocs\restaurante\lineas\deposito.php             | PHP        |        173 |          3 |         15 |        191 |
+| c:\xampp\htdocs\restaurante\lineas\eliminar_carrito.php     | PHP        |         17 |          0 |          1 |         18 |
+| c:\xampp\htdocs\restaurante\lineas\enviar_ticket.php        | PHP        |        166 |          5 |         17 |        188 |
+| c:\xampp\htdocs\restaurante\lineas\guardar_modificacion.php | PHP        |         61 |          3 |         12 |         76 |
+| c:\xampp\htdocs\restaurante\lineas\index.css                | PostCSS    |        219 |          9 |          1 |        229 |
+| c:\xampp\htdocs\restaurante\lineas\index.html               | HTML       |        260 |          0 |         25 |        285 |
+| c:\xampp\htdocs\restaurante\lineas\index.php                | PHP        |        291 |         23 |         31 |        345 |
+| c:\xampp\htdocs\restaurante\lineas\ingresar.html            | HTML       |        248 |          0 |          5 |        253 |
+| c:\xampp\htdocs\restaurante\lineas\login.php                | PHP        |        237 |          7 |         10 |        254 |
+| c:\xampp\htdocs\restaurante\lineas\logout.php               | PHP        |          8 |          0 |          1 |          9 |
+| c:\xampp\htdocs\restaurante\lineas\menu.php                 | PHP        |        940 |         67 |        111 |      1,118 |
+| c:\xampp\htdocs\restaurante\lineas\normalize.css            | PostCSS    |        181 |        158 |         92 |        431 |
+| c:\xampp\htdocs\restaurante\lineas\pago.php                 | PHP        |        439 |         19 |         49 |        507 |
+| c:\xampp\htdocs\restaurante\lineas\pago_procesar.php        | PHP        |         64 |         11 |         18 |         93 |
+| c:\xampp\htdocs\restaurante\lineas\pedidos.html             | HTML       |        384 |          1 |         38 |        423 |
+| c:\xampp\htdocs\restaurante\lineas\pedidos.php              | PHP        |        861 |         57 |        137 |      1,055 |
+| c:\xampp\htdocs\restaurante\lineas\procesar_login.php       | PHP        |         35 |         10 |          8 |         53 |
+| c:\xampp\htdocs\restaurante\lineas\registro.php             | PHP        |         47 |          4 |         10 |         61 |
+| c:\xampp\htdocs\restaurante\lineas\repetir_pedido.php       | PHP        |         23 |          0 |          6 |         29 |
+| c:\xampp\htdocs\restaurante\lineas\ticket.php               | PHP        |        385 |         39 |         43 |        467 |
+| c:\xampp\htdocs\restaurante\lineas\ubicacion.html           | HTML       |        212 |          0 |         26 |        238 |
+| c:\xampp\htdocs\restaurante\lineas\ubicacion.php            | PHP        |        295 |          5 |         39 |        339 |
+| c:\xampp\htdocs\restaurante\lineas\verificar_pedido.php     | PHP        |        123 |          7 |         20 |        150 |
+| Total                                                       |            |      6,529 |        479 |        840 |      7,848 |
++-------------------------------------------------------------+------------+------------+------------+------------+------------+

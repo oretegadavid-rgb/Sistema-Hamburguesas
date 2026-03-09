@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse - K-Hamburguesas</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* == ESTILOS BASE Y AJUSTES PARA LA CONSISTENCIA == */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-image: url('Imagenes/bueno.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .contenedor {
+            background-color: transparent;
+            width: 100%;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: transparent;
+        }
+        .logo p {
+            font-size: 2.2rem;
+            color: rgb(255, 255, 255);
+            margin: 0;
+        }
+        .logo p span {
+            font-size: 1.8rem;
+            color: orange;
+        }
+        .navegacion {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .navegacion li a {
+            font-size: 1.1rem;
+            position: relative;
+            text-decoration: none;
+            color: #fff;
+            transition: transform 0.2s ease-in-out;
+            padding: 0 10px;
+        }
+        .navegacion a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #ffb847;
+            transition: width 0.3s ease;
+        }
+        .navegacion a:hover {
+            transform: scale(0.95);
+        }
+        .navegacion a:hover::after {
+            width: 100%;
+        }
+        .hamburguesa {
+            display: none;
+        }
+        @media (max-width: 768px) {
+            .navegacion {
+                display: none;
+            }
+            .hamburguesa {
+                display: block;
+            }
+        }
+        .btn-nav {
+            background-color: orange;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .btn-nav:hover {
+            background-color: #ff9900;
+        }
+        main {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+            width: 100%;
+            padding: 4rem 2rem;
+        }
+        .form-card {
+            background-color: #fff;
+            padding: 3rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 100%;
+            max-width: 450px;
+            margin: 0 auto;
+        }
+        .form-card h2 {
+            font-size: 2.5rem;
+            color: #ffb847;
+            margin-bottom: 2rem;
+        }
+        .form-card .campo-form {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+        .form-card label {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .form-card input {
+            padding: 0.9rem;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .form-card input:focus {
+            outline: none;
+            border-color: #ffb847;
+            box-shadow: 0 0 5px rgba(255, 184, 71, 0.5);
+        }
+
+        /* === BOTÓN REGISTRARSE MEJORADO === */
+        .form-card button {
+            background: linear-gradient(135deg, #ffb847, #ff7b00);
+            color: #fff;
+            padding: 1rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.3rem;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            box-shadow: 0 0 15px rgba(255, 153, 0, 0.5);
+        }
+        .form-card button:hover {
+            background: linear-gradient(135deg, #ff9900, #ff6600);
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(255, 102, 0, 0.8);
+        }
+
+        .form-toggle {
+            margin-top: 1.5rem;
+            font-size: 1rem;
+        }
+        .form-toggle p {
+            margin: 0;
+            color: #666;
+        }
+        .form-toggle a {
+            color: #ffb847;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        .form-toggle a:hover {
+            color: #ff9900;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <header class="header">
+            <div class="logo">
+                <p>K<span>- Hamburguesas</span></p>
+            </div>
+            <div class="hamburguesa">
+                <img src="Imagenes/menu.png" alt="Menu hamburguesa">
+            </div>
+            <nav class="menu">
+                <ul class="navegacion">
+                    <li><a href="http://localhost/restaurante/index.html">Inicio</a></li>
+                    <li><a href="http://localhost/restaurante/menu.php">Menú</a></li>
+                    <li><a href="http://localhost/restaurante/pedidos.html">Pedidos</a></li>
+                    <li><a href="http://localhost/restaurante/ubicacion.html">Ubicación</a></li>
+                    <li><a href="http://localhost/restaurante/registro.html" class="btn-nav">Iniciar Sesión</a></li>
+                    <li><a href="#" class="btn-nav">Registrar</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="form-card">
+                <h2>Registrarse</h2>
+                <form action="registro.php" method="POST">
+                    <div class="campo-form">
+                        <label for="register-name">Nombre Completo</label>
+                        <input type="text" id="register-name" name="nombre" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="campo-form">
+                        <label for="register-email">Correo Electrónico</label>
+                        <input type="email" id="register-email" name="email" placeholder="tu-correo@ejemplo.com" required>
+                    </div>
+                    <div class="campo-form">
+                        <label for="register-password">Contraseña</label>
+                        <input type="password" id="register-password" name="password" placeholder="Crea una contraseña" required>
+                    </div>
+                    <div class="campo-form">
+                        <label for="confirm-password">Confirmar Contraseña</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Repite tu contraseña" required>
+                    </div>
+                    <button type="submit">Registrarse</button>
+                </form>
+                <div class="form-toggle">
+                    <p>¿Ya tienes una cuenta? <a href="registro.html">Inicia Sesión</a></p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

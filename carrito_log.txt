@@ -1,0 +1,65 @@
+[2025-10-24 15:16:24] Recibido POST para añadir producto ID: 5
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":5,"cantidad":1}]
+---
+[2025-10-24 15:18:17] Recibido POST para añadir producto ID: 18
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":18,"cantidad":1}]
+---
+[2025-10-24 15:18:40] Recibido POST para añadir producto ID: 18
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":18,"cantidad":1}]
+---
+[2025-10-24 15:18:51] Recibido POST para añadir producto ID: 18
+Carrito ANTES: [{"id_producto":18,"cantidad":1}]
+Producto encontrado, cantidad incrementada a: 2
+Carrito DESPUÉS: [{"id_producto":18,"cantidad":2}]
+---
+[2025-10-24 15:34:21] Recibido POST para añadir producto ID: 55
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":55,"cantidad":1}]
+---
+[2025-10-24 15:40:22] Recibido POST para añadir producto ID: 9
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":9,"cantidad":1}]
+---
+[2025-10-24 17:51:44] Recibido POST para añadir producto ID: 53
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":53,"cantidad":1}]
+---
+[2025-10-24 17:52:07] Recibido POST para añadir producto ID: 20
+Carrito ANTES: [{"id_producto":53,"cantidad":1}]
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1}]
+---
+[2025-10-24 18:01:27] Recibido POST para añadir producto ID: 18
+Carrito ANTES: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1}]
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1}]
+---
+[2025-10-24 18:01:37] Recibido POST para añadir producto ID: 55
+Carrito ANTES: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1}]
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1},{"id_producto":55,"cantidad":1}]
+---
+[2025-10-24 18:02:42] Recibido POST para añadir producto ID: 51
+Carrito ANTES: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1},{"id_producto":55,"cantidad":1}]
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1},{"id_producto":55,"cantidad":1},{"id_producto":51,"cantidad":1}]
+---
+[2025-10-24 18:11:25] Recibido POST para añadir producto ID: 55
+Carrito ANTES: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1},{"id_producto":55,"cantidad":1},{"id_producto":51,"cantidad":1}]
+Producto encontrado, cantidad incrementada a: 2
+Carrito DESPUÉS: [{"id_producto":53,"cantidad":1},{"id_producto":20,"cantidad":1},{"id_producto":18,"cantidad":1},{"id_producto":55,"cantidad":2},{"id_producto":51,"cantidad":1}]
+---
+[2025-10-24 22:49:04] Recibido POST para añadir producto ID: 55
+Carrito ANTES: []
+Producto nuevo añadido.
+Carrito DESPUÉS: [{"id_producto":55,"cantidad":1}]
+---

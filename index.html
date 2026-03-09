@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Corrección para que el fondo cubra toda la pantalla */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ==================================== */
+        /* == APARTADO PARA LA IMAGEN DE FONDO == */
+        /* ==================================== */
+        body {
+            background-image: url('Imagenes/bueno.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        /* La corrección del fondo de la página */
+        .contenedor {
+            background-color: transparent;
+        }
+
+        /* ===== AJUSTES DE COLOR DE FUENTE A BLANCO ===== */
+        .informacion h1,
+        .informacion p {
+            color: #fff; /* Color blanco */
+        }
+        
+        .navegacion a {
+            color: #fff; /* Color blanco para los enlaces */
+        }
+        
+        /* ===== AJUSTE DE COLOR DEL LOGO ===== */
+        .logo p {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.2rem;
+            color: rgb(255, 255, 255); /* La 'K' ahora es verde */
+        }
+        .logo p span {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            color: orange; /* '- Hamburguesas' ahora es anaranjado */
+        }
+
+        /* Estilo base y transición para TODOS los botones */
+        button {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            padding: 12px 24px;
+            transition: transform 0.2s ease-in-out;
+        }
+        button:hover {
+            transform: scale(0.95);
+        }
+
+        /* Estilo para los botones de plato */
+        .plato--info button {
+            width: 50px;
+            height: 50px;
+            font-size: 1.5rem;
+        }
+        .plato--info button:hover {
+            transform: scale(0.9);
+        }
+
+        /* Estilo para el título "Ordena tu comida favorita" con animación de inicio y hover */
+        .informacion h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            text-align: left;
+            animation: slideAndScaleIn 1.5s ease-out forwards;
+            opacity: 0;
+            transition: transform 0.3s ease;
+        }
+        .informacion h1:hover {
+            transform: scale(1.05);
+        }
+        @keyframes slideAndScaleIn {
+            0% {
+                transform: translateY(-50px) scale(0.9);
+                opacity: 0;
+            }
+            70% {
+                transform: translateY(5px) scale(1.05);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+        }
+        
+        /* Estilo para los enlaces de navegación */
+        .navegacion a {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            position: relative;
+            text-decoration: none;
+            transition: transform 0.2s ease-in-out;
+        }
+        
+        /* Crea la pseudo-clase para la línea */
+        .navegacion a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #ffb847;
+            transition: width 0.3s ease;
+        }
+
+        /* Efecto al pasar el cursor sobre los enlaces */
+        .navegacion a:hover {
+            transform: scale(0.95);
+        }
+        
+        /* Anima la línea al pasar el cursor */
+        .navegacion a:hover::after {
+            width: 100%;
+        }
+
+        /* ================================================= */
+        /* == AJUSTES PARA LA IMAGEN DE LA CERVEZA EN ASIDE == */
+        /* ================================================= */
+
+        /* Aumenta el espacio entre la barra de navegación y el contenido principal */
+        .presentacion {
+            margin-top: 5rem;
+        }
+
+        /* La imagen de la cerveza (presentacion--imagen) ahora es un cuadro sin puntas */
+        .presentacion--imagen img {
+            border-radius: 15px; /* Esquinas redondeadas para que no tenga "puntas" */
+            transform: none; /* Asegura que no haya rotación */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Una sombra para que destaque como una tarjeta */
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transiciones suaves */
+        }
+        /* Efecto de hover para la imagen */
+        .presentacion--imagen img:hover {
+            transform: scale(1.02); /* Ligeramente más grande al pasar el cursor */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6); /* Sombra más intensa al pasar el cursor */
+        }
+
+        /* ======================================== */
+        /* == AJUSTES PARA LAS TARJETAS DE PLATOS == */
+        /* ======================================== */
+        
+        /* Título de platos populares */
+        .comida--titulo {
+            color: #fff; /* El título es blanco */
+        }
+
+        /* Contenedor de las tarjetas para la separación */
+        .platos {
+            display: flex; /* O 'grid' si lo prefieres */
+            gap: 2rem; /* Espacio entre las tarjetas */
+        }
+        
+        /* Estilo para las tarjetas de los platos */
+        .plato {
+            background-color: #fff; /* Fondo blanco */
+            border-radius: 15px; /* Bordes redondeados */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+            padding: 2rem;
+            text-align: center;
+            cursor: pointer; /* Cambio de cursor para indicar que es interactivo */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Efecto de hover para las tarjetas de los platos */
+        .plato:hover {
+            transform: scale(1.05); /* Se agranda un poco */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* La sombra se intensifica */
+        }
+        
+        /* Sombreado de las imágenes de los platos eliminado */
+        .plato img {
+            box-shadow: none;
+            border-radius: 8px; 
+        }
+        
+        .hamburguesa img {
+            filter: drop-shadow(0 0 15px rgba(255, 165, 0, 0.7)); /* Brillo anaranjado más pronunciado */
+            transition: transform 0.3s ease; /* Transición para un efecto suave al interactuar */
+        }
+
+        .hamburguesa img:hover {
+            transform: scale(1.1); /* Ligeramente más grande al pasar el ratón */
+        }
+
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <header class="header">
+            <div class="logo">
+                <p>K<span>- Hamburguesas</span></p>
+            </div>
+            <div class="hamburguesa">
+                <img src="Imagenes/alitas.png" alt="Menu hamburguesa">
+            </div>
+            <nav class="menu">
+                <ul class="navegacion">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="http://localhost/restaurante/menu.php">Menu</a></li>
+                    <li><a href="http://localhost/restaurante/pedidos.html">Pedidos</a></li>
+                    <li><a href="http://localhost/restaurante/ubicacion.html">Ubicacion</a></li>
+                    <li><a href="http://localhost/restaurante/registro.html">Iniciar Session</a><a href="http://localhost/restaurante/ingresar.html">Registrar</a></li>
+                </ul>
+            </nav>
+        </header>
+        <aside class="presentacion">
+            <div class="informacion">
+                <h1>Ordena tu comida favorita</h1>
+                <div>
+                    <p>Prepárate para un festín de sabor. En K-Hamburguesas,</p>
+                    <p>la frescura y la calidad se encuentran en cada bocado,</p>
+                    <p>siempre a tu alcance.</p>
+                </div>
+            </div>
+            <div class="presentacion--imagen">
+                <img src="Imagenes/cerveza.png" alt="Imagen presentacion">
+            </div>
+        </aside>
+        <main class="comida">
+            <h2 class="comida--titulo">Platos populares</h2>
+            <div class="platos">
+                <article class="plato">
+                    <img src="Imagenes/hamburguesa.png" alt="Hamburguesa">
+                    <h1>Hamburguesa de Carne</h1>
+                    <p>Jugosa carne a la parrilla, queso cheddar derretido, lechuga crujiente, rodajas de tomate fresco y un pan brioche suave..</p>
+                    <div class="plato--info">
+                        <p>$12.99</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+                <article class="plato">
+                    <img src="Imagenes/alitas-removebg-preview.png" alt="Pollo frito">
+                    <h1>Alitas grandes BBQ</h1>
+                    <p>Tiernas y jugosas alitas de pollo bañadas en nuestra salsa BBQ dulce y ahumada..</p>
+                    <div class="plato--info">
+                        <p>$10.99</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+                <article class="plato">
+                    <img src="Imagenes/papas-fritas.png" alt="Papas fritas">
+                    <h1>Papas grandes fritas</h1>
+                    <p>Papas recién cortadas, fritas hasta lograr una textura dorada y crujiente, con un toque de sal.</p>
+                    <div class="plato--info">
+                        <p>$10.99</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+                <article class="plato">
+                    <img src="Imagenes/hamburguesa-grande.png" alt="Hamburguesa XL">
+                    <h1>Hamburguesa XL</h1>
+                    <p>Doble de jugosa carne, doble capa de queso cheddar, cebolla y pepinillos, todo apilado en un suave pan.</p>
+                    <div class="plato--info">
+                        <p>$10.99</p>
+                        <button type="button">+</button>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
